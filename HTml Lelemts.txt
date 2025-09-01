@@ -1,0 +1,170 @@
+
+Document Structure
+
+<html> – root of an HTML page.
+👉 All other tags go inside this.
+
+<head> – contains metadata.
+👉 Not shown on the page but important for search engines, CSS, and scripts.
+
+<body> – contains the visible content.
+👉 Whatever you see in the browser goes here.
+
+<!DOCTYPE html> – declares HTML5.
+👉 Tells the browser: “This is an HTML5 document, use the modern rules.”
+
+2. Metadata & Head Elements
+
+<title> – title of the page.
+👉 Shows in the browser tab, very important for SEO (search engines).
+
+<meta> – meta information.
+👉 Example: <meta charset="UTF-8"> sets character encoding, <meta name="viewport"> makes pages responsive.
+
+<link> – links external files.
+👉 Most common use: <link rel="stylesheet" href="style.css"> to add CSS.
+
+<style> – internal CSS.
+👉 Lets you style directly inside the HTML, but best practice is to use external CSS.
+
+<script> – for JavaScript code.
+👉 Usually placed before </body> so it doesn’t block the page from loading.
+
+3. Text Content
+
+<h1> to <h6> – headings.
+👉 Use <h1> for main title, <h2> for sub-titles, etc. Helps with page structure & SEO.
+
+<p> – paragraph.
+👉 Basic text block.
+
+<span> – inline container.
+👉 Used when you want to style part of a sentence.
+
+<br> – line break.
+👉 Moves text to a new line (like pressing Enter once).
+
+<hr> – horizontal rule.
+👉 Adds a visual divider across the page.
+
+4. Formatting
+
+<b> – bold text (no extra meaning).
+
+<strong> – bold text but semantically important.
+👉 Search engines give weight to <strong>.
+
+<i> – italic text (no extra meaning).
+
+<em> – italic text with emphasis.
+👉 Screen readers stress the word when reading.
+
+<u> – underline text.
+
+<mark> – highlight text.
+👉 Useful for search results highlighting.
+
+<small> – small print.
+👉 For disclaimers, side notes.
+
+<sup> – superscript (like x²).
+
+<sub> – subscript (like H₂O).
+
+5. Lists
+
+<ul> – unordered list (bullets).
+
+<ol> – ordered list (numbers/letters).
+
+<li> – list item inside <ul> or <ol>.
+
+<dl> – description list.
+
+<dt> – term in a description list.
+
+<dd> – description of the term.
+👉 Use description lists for definitions, FAQs, or key-value pairs.
+
+6. Links & Media
+
+<a> – hyperlink.
+👉 Needs href="URL". Example: <a href="https://ubos.org">Visit UBOS</a>.
+
+<img> – image.
+👉 Needs src="image.jpg" and alt="description" for accessibility.
+
+<video> – embed video with controls.
+👉 Needs <source src="movie.mp4" type="video/mp4">.
+
+<audio> – embed sound.
+
+<source> – defines media file formats inside <video> or <audio>.
+
+<iframe> – embed another webpage (like YouTube videos, Google Maps).
+
+7. Tables
+
+<table> – main table container.
+
+<tr> – table row.
+
+<td> – table cell (data).
+
+<th> – header cell (bold, centered by default).
+
+<thead> – table header section.
+
+<tbody> – table body section.
+
+<tfoot> – table footer section.
+👉 Always add headers (<th>) for accessibility and clarity.
+
+8. Forms & Input
+
+<form> – wraps all form elements.
+
+<input> – versatile input: text, email, password, checkbox, radio, etc.
+
+<textarea> – bigger multi-line text box.
+
+<button> – clickable button.
+
+<select> – dropdown menu.
+
+<option> – items in the dropdown.
+
+<label> – descriptive text linked to inputs.
+👉 Use for="inputID" in <label> to connect with <input id="inputID">.
+
+9. Semantic Layout
+
+<header> – top section (logo, nav, title).
+
+<nav> – group of navigation links.
+
+<main> – main content of page (unique, one per page).
+
+<section> – thematic grouping (e.g., chapter, services).
+
+<article> – independent content (e.g., blog post, news item).
+
+<aside> – side content (ads, sidebar, quotes).
+
+<footer> – bottom section (copyright, contact info).
+
+<div> – general container.
+👉 Use semantic tags when possible, and <div> only when no better semantic tag exists.
+
+10. Interactive & Advanced
+
+<details> – collapsible content.
+👉 Expands when clicked.
+
+<summary> – visible heading for <details>.
+
+<dialog> – popup dialog box.
+
+<canvas> – space for JavaScript graphics.
+
+<svg> – scalable vector graphics (icons, charts, maps).

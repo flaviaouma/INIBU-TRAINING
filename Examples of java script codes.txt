@@ -1,0 +1,141 @@
+1. What is a JavaScript Function?
+
+A function is a block of code that does something when you call it.
+You can define it once and reuse it many times.
+
+function sayHello() {
+  alert("Hello, welcome to my page!");
+}
+
+function sayHello() {
+  alert("Hello, welcome to my page!");
+}
+
+How to Add JavaScript to HTML
+
+You can add functions:
+
+Inside the <script> tag (recommended at the bottom of <body>)
+
+Or from an external .js file
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Function Example</title>
+</head>
+<body>
+
+<h1>Click the button below</h1>
+<button onclick="sayHello()">Click Me!</button> <!-- Calls the function -->
+
+<script>
+  // This is our JavaScript function
+  function sayHello() {
+    alert("Hello, welcome to my page!");
+  }
+</script>
+
+</body>
+</html>
+
+Explanation:
+
+<button onclick="sayHello()">Click Me!</button>
+👉 When you click the button, it runs the function.
+
+<script> ... </script>
+👉 Holds the JavaScript code.
+
+Another Example: Changing HTML Content
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Change Text Example</title>
+</head>
+<body>
+
+<p id="demo">This is the original text.</p>
+<button onclick="changeText()">Change Text</button>
+
+<script>
+  function changeText() {
+    document.getElementById("demo").innerHTML = "The text has been changed!";
+  }
+</script>
+
+</body>
+</html>
+
+Here the function finds the paragraph with id="demo" and replaces its text.
+
+Show an Alert Message
+<button onclick="sayHello()">Say Hello</button>
+
+<script>
+function sayHello() {
+  alert("Hello, welcome to my website!");
+}
+</script>
+👉 Displays a popup alert when the button is clicked.
+
+
+Change text
+<p id="demo">Original text</p>
+<button onclick="changeText()">Change Text</button>
+
+<script>
+function changeText() {
+  document.getElementById("demo").innerHTML = "New text added!";
+}
+</script>
+👉 Replaces text inside a paragraph.
+
+Change Background Color
+<button onclick="changeBackground()">Change Background</button>
+
+<script>
+function changeBackground() {
+  document.body.style.backgroundColor = "lightblue";
+}
+</script>
+Changes the page background color.
+
+Get input value
+<input type="text" id="name" placeholder="Enter your name">
+<button onclick="showName()">Submit</button>
+
+<script>
+function showName() {
+  let name = document.getElementById("name").value;
+  alert("Hello " + name + "!");
+}
+</script>
+
+Reads text from an input box and shows it in an alert.
+
+Display Current Date & Time
+<button onclick="showDate()">Show Date</button>
+<p id="date"></p>
+
+<script>
+function showDate() {
+  document.getElementById("date").innerHTML = new Date();
+}
+</script>
+
+
+👉 Shows the current date and time.
+
+Mouse Over Event
+<p id="hoverMe" onmouseover="changeColor()">Hover over me!</p>
+
+<script>
+function changeColor() {
+  document.getElementById("hoverMe").style.color = "red";
+}
+</script>
+
+
+👉 Changes text color when you hover over it.
